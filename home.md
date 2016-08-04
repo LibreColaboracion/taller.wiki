@@ -1,4 +1,4 @@
-#Enlaces Guías
+#Enlaces a guías de usuario.
 
 * [**Guía básica Sozi**](https://github.com/LibreColaboracion/taller/wiki/Sozi)
 * [**Guía básica Git**](https://github.com/LibreColaboracion/taller/wiki/Git)
