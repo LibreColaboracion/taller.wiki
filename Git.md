@@ -58,7 +58,7 @@ El proyecto en git se divide en tres archivos diferentes que son:
 
 + **git fetch :** Actualiza el head de la rama remota, sin alterar los cambios locales en los que se estén trabajando.
 
-+ **git merge origin/master :** Une los cambios hechos en la rama remota (origin) a nuestro rama principal. (master).
++ **git merge origin master :** Une los cambios hechos en la rama remota (origin) a nuestro rama principal. (master).
 
 + **git pull :** Actualiza el head de la rama remota y une los cambios hechos con nuestra rama principal.
 
