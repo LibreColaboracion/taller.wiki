@@ -11,7 +11,7 @@ Durante esta guía se trabajara:
 
 **1. len(str):** Longitud de la cadena de texto o cantidad de miembros del arreglo.
 
-**2. str.replace('cadena a cambiar',´nueva cadena´):** Remplasa una cadena de texto por otra.
+**2. str.replace('cadena a cambiar','nueva cadena'):** Remplasa una cadena de texto por otra.
 
 **3. str.split('argumento'):** Corta las cadenas de texto tomando como referencia el argumento, si no se espesifica el argumento  se toma el espacio coo tal.
 
