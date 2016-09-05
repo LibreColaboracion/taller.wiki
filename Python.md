@@ -34,3 +34,5 @@ Durante esta guía se trabajara:
 **12. str.startswith("argumento"):** Indica si la cadena de texto comienza por el argumento.
 
 **13. str.endswith("argumento"):** Indica si la cadena de texto termina por el argumento.
+
+**NO olvidar a futuro ver el metodo .format('0','1')**
