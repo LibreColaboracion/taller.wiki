@@ -99,3 +99,5 @@ Mediante el  archivo .bash_profile podemos personalizar  los comandos que usamos
 3. Guardamos el archivo.
 
 De esta forma podemos crear tantos alias como queramos para facilitar el trabajo.
+
+**En este [hipervinculo](https://github.com/LibreColaboracion/taller/blob/master/bash/ejercicios.sh) encontraras información de progrmación basica en bash.**
