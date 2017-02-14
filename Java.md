@@ -11,7 +11,40 @@
 
 Para ejecutar el programa se necesita primero compilarlo usando el comando __javac__ seguido del nombre del archivo, en segunda instancia se vuelve a ejecutar solo el nombre del archivo con el comando __java__ antepuesto.
 
-##  Variables de tipo cadena de texto
+## Entrada de datos por teclado
+
+1. Importar la librería __import java.util.Scanner;__.
+
+2. Creamos un objeto del tipo scanner según dispositivo, en caso del teclado es:
+```
+  Scanner teclado = new Scanner(System.in);
+```
+3. Se declara una variable según el tipo de entrada que se deseé.
+
+4. Según el tipo de variable declarada también se genera el tipo de dato que puede capturar por ejemplo:
+    
+    * Enteros
+      ```
+        int n;
+        System.out.print("Introduzca un número entero: ");
+        n = sc.nextInt();
+      ```
+  
+    * Decimal
+      ```
+        double x;
+        System.out.print("Introduzca número de tipo double: ");
+        x = sc.nextDouble();
+      ```
+  
+    * Cadena de texto
+      ```
+        String s;
+        System.out.print("Introduzca texto: ");
+        s = sc.nextLine();
+      ```
+
+## Variables de tipo cadena de texto
 
 Las variables tipo texto se declaran anteponiendo la palabra String y seguido a eso el nombre de la variable: 
 ```
