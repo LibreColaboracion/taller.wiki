@@ -104,44 +104,44 @@ De esta forma podemos crear tantos alias como queramos para facilitar el trabajo
 
 + ### Operadores Numéricos
 
-1. -eq Igual que 
+	+ -eq Igual que 
 
-2. -ge Más grande o igual que 
+	+ -ge Más grande o igual que 
 
-3. -gt Más grande que 
+	+ -gt Más grande que 
 
-4. -le Menor o igual que 
+	+ -le Menor o igual que 
 
-5. -lt Menor que 
+	+ -lt Menor que 
 
-6. -ne Distingo que 
+	+ -ne Distingo que 
 
 + ### Operadores de Cadena
 
-= Iguales 
-!= Diferentes 
--n Con longitud mayor que 0 
--z Longitud igual a 0 o vacío 
+	+ = Iguales 
+	+ != Diferentes 
+	+ -n Con longitud mayor que 0 
+	+ -z Longitud igual a 0 o vacío 
 
 + ### Operadores de Ficheros
 
--d Es un directorio 
--e Existe el fichero 
--f Es un fichero ordinario 
--r Es leíble 
--s Es no vacío 
--w Es escribible 
--x Es ejecutable 
--O Eres el dueño del fichero 
--G El grupo del fichero es igual al tuyo 
--x Es ejecutable 
--nt Fichero1 es mas reciente que fichero2 
--ot Fichero1 es mas antiguo que fichero2 
+	+ -d Es un directorio 
+	+ -e Existe el fichero 
+	+ -f Es un fichero ordinario 
+	+ -r Es leíble 
+	+ -s Es no vacío 
+	+ -w Es escribible 
+	+ -x Es ejecutable 
+	+ -O Eres el dueño del fichero 
+	+ -G El grupo del fichero es igual al tuyo 
+	+ -x Es ejecutable 
+	+ -nt Fichero1 es mas reciente que fichero2 
+	+ -ot Fichero1 es mas antiguo que fichero2 
 
 + ### Operadores Booleanos
 
-! Negación 
--a and 
--o or
+	+ ! Negación 
+	+ -a and 
+	+ -o or
 
 **En este [hipervinculo](https://github.com/LibreColaboracion/taller/blob/master/bash/ejercicios.sh) encontraras información de progrmación basica en bash.**
