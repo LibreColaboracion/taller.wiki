@@ -34,6 +34,8 @@ El proyecto en git se divide en tres archivos diferentes que son:
 
 + **git reset HEAD filename :** Descarta los cambios hecho en el archivo para visualizarlos en el area de trabajo.
 
++ **git reset --hard HEAD :** Se descartan todo los cambios previos al ultimo commit.
+
 + **git reset SHA :** Se puede utilizar para restablecer a un commit anterior en el historial de cambios.
 
 ### Comandos Nivel 3
